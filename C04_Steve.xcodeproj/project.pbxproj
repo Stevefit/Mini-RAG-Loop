@@ -6,6 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AA92353B303C339500D61F46 /* BenchmarkHelpers in Frameworks */ = {isa = PBXBuildFile; productRef = AA92353A303C339500D61F46 /* BenchmarkHelpers */; };
+		AA92353D303C339500D61F46 /* IntegrationTestHelpers in Frameworks */ = {isa = PBXBuildFile; productRef = AA92353C303C339500D61F46 /* IntegrationTestHelpers */; };
+		AA92353F303C339500D61F46 /* MLXEmbedders in Frameworks */ = {isa = PBXBuildFile; productRef = AA92353E303C339500D61F46 /* MLXEmbedders */; };
+		AA923541303C339500D61F46 /* MLXHuggingFace in Frameworks */ = {isa = PBXBuildFile; productRef = AA923540303C339500D61F46 /* MLXHuggingFace */; };
+		AA923543303C339500D61F46 /* MLXLLM in Frameworks */ = {isa = PBXBuildFile; productRef = AA923542303C339500D61F46 /* MLXLLM */; };
+		AA923545303C339500D61F46 /* MLXLMCommon in Frameworks */ = {isa = PBXBuildFile; productRef = AA923544303C339500D61F46 /* MLXLMCommon */; };
+		AA923547303C339500D61F46 /* MLXVLM in Frameworks */ = {isa = PBXBuildFile; productRef = AA923546303C339500D61F46 /* MLXVLM */; };
+		AA92354A303C33E800D61F46 /* HuggingFace in Frameworks */ = {isa = PBXBuildFile; productRef = AA923549303C33E800D61F46 /* HuggingFace */; };
+		AA92354D303C340D00D61F46 /* Hub in Frameworks */ = {isa = PBXBuildFile; productRef = AA92354C303C340D00D61F46 /* Hub */; };
+		AA92354F303C340D00D61F46 /* Tokenizers in Frameworks */ = {isa = PBXBuildFile; productRef = AA92354E303C340D00D61F46 /* Tokenizers */; };
+		AA923551303C340D00D61F46 /* Transformers in Frameworks */ = {isa = PBXBuildFile; productRef = AA923550303C340D00D61F46 /* Transformers */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		AA923522303C2B5A00D61F46 /* C04_Steve.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = C04_Steve.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +37,17 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA92354D303C340D00D61F46 /* Hub in Frameworks */,
+				AA923543303C339500D61F46 /* MLXLLM in Frameworks */,
+				AA92353B303C339500D61F46 /* BenchmarkHelpers in Frameworks */,
+				AA92353D303C339500D61F46 /* IntegrationTestHelpers in Frameworks */,
+				AA92354F303C340D00D61F46 /* Tokenizers in Frameworks */,
+				AA92354A303C33E800D61F46 /* HuggingFace in Frameworks */,
+				AA923547303C339500D61F46 /* MLXVLM in Frameworks */,
+				AA923551303C340D00D61F46 /* Transformers in Frameworks */,
+				AA92353F303C339500D61F46 /* MLXEmbedders in Frameworks */,
+				AA923545303C339500D61F46 /* MLXLMCommon in Frameworks */,
+				AA923541303C339500D61F46 /* MLXHuggingFace in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +90,17 @@
 			);
 			name = C04_Steve;
 			packageProductDependencies = (
+				AA92353A303C339500D61F46 /* BenchmarkHelpers */,
+				AA92353C303C339500D61F46 /* IntegrationTestHelpers */,
+				AA92353E303C339500D61F46 /* MLXEmbedders */,
+				AA923540303C339500D61F46 /* MLXHuggingFace */,
+				AA923542303C339500D61F46 /* MLXLLM */,
+				AA923544303C339500D61F46 /* MLXLMCommon */,
+				AA923546303C339500D61F46 /* MLXVLM */,
+				AA923549303C33E800D61F46 /* HuggingFace */,
+				AA92354C303C340D00D61F46 /* Hub */,
+				AA92354E303C340D00D61F46 /* Tokenizers */,
+				AA923550303C340D00D61F46 /* Transformers */,
 			);
 			productName = C04_Steve;
 			productReference = AA923522303C2B5A00D61F46 /* C04_Steve.app */;
@@ -94,6 +130,11 @@
 			);
 			mainGroup = AA923519303C2B5A00D61F46;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */,
+				AA923548303C33E800D61F46 /* XCRemoteSwiftPackageReference "swift-huggingface" */,
+				AA92354B303C340D00D61F46 /* XCRemoteSwiftPackageReference "swift-transformers" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = AA923523303C2B5A00D61F46 /* Products */;
 			projectDirPath = "";
@@ -332,6 +373,91 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-lm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.31.4;
+			};
+		};
+		AA923548303C33E800D61F46 /* XCRemoteSwiftPackageReference "swift-huggingface" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/huggingface/swift-huggingface";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.0;
+			};
+		};
+		AA92354B303C340D00D61F46 /* XCRemoteSwiftPackageReference "swift-transformers" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/huggingface/swift-transformers";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.3.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA92353A303C339500D61F46 /* BenchmarkHelpers */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = BenchmarkHelpers;
+		};
+		AA92353C303C339500D61F46 /* IntegrationTestHelpers */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = IntegrationTestHelpers;
+		};
+		AA92353E303C339500D61F46 /* MLXEmbedders */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXEmbedders;
+		};
+		AA923540303C339500D61F46 /* MLXHuggingFace */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXHuggingFace;
+		};
+		AA923542303C339500D61F46 /* MLXLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLLM;
+		};
+		AA923544303C339500D61F46 /* MLXLMCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLMCommon;
+		};
+		AA923546303C339500D61F46 /* MLXVLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA923539303C339500D61F46 /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXVLM;
+		};
+		AA923549303C33E800D61F46 /* HuggingFace */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA923548303C33E800D61F46 /* XCRemoteSwiftPackageReference "swift-huggingface" */;
+			productName = HuggingFace;
+		};
+		AA92354C303C340D00D61F46 /* Hub */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA92354B303C340D00D61F46 /* XCRemoteSwiftPackageReference "swift-transformers" */;
+			productName = Hub;
+		};
+		AA92354E303C340D00D61F46 /* Tokenizers */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA92354B303C340D00D61F46 /* XCRemoteSwiftPackageReference "swift-transformers" */;
+			productName = Tokenizers;
+		};
+		AA923550303C340D00D61F46 /* Transformers */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA92354B303C340D00D61F46 /* XCRemoteSwiftPackageReference "swift-transformers" */;
+			productName = Transformers;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = AA92351A303C2B5A00D61F46 /* Project object */;
 }
